@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unit-scale-shorts-maker"
+version = "0.1.0"
+description = "Procedural 9:16 vertical unit-comparison Shorts renderer with animated counters, bouncing silhouettes, and copyright-free synth audio."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.0"]
+authors = [{ name = "Taylor Amarel" }]
+
+[project.scripts]
+unit-scale-shorts-maker = "unit_scale_shorts_maker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+unit_scale_shorts_maker = ["data/*.json"]
