@@ -24,6 +24,22 @@
     "header_hex": { "type": "choice", "values": ["#4ade80"], "active": "#4ade80" },
     "text_hex": { "type": "choice", "values": ["#f8fafc"], "active": "#f8fafc" },
     "muted_hex": { "type": "choice", "values": ["#94a3b8"], "active": "#94a3b8" },
-    "accent_hex": { "type": "choice", "values": ["#38bdf8"], "active": "#38bdf8" }
+    "accent_hex": { "type": "choice", "values": ["#38bdf8"], "active": "#38bdf8" },
+    "ass_font_name": { "type": "choice", "values": ["DejaVu Sans"], "active": "DejaVu Sans" },
+    "ass_font_px": { "type": "integer_range", "low": 24, "active": 56, "high": 120 },
+    "ass_primary_color": { "type": "choice", "values": ["&H0000F2FF"], "active": "&H0000F2FF" },
+    "ass_secondary_color": { "type": "choice", "values": ["&H00F8FAFC"], "active": "&H00F8FAFC" },
+    "ass_outline_color": { "type": "choice", "values": ["&H00070B14"], "active": "&H00070B14" },
+    "ass_margin_v_px": { "type": "integer_range", "low": 40, "active": 220, "high": 600 },
+    "ass_outline_px": { "type": "integer_range", "low": 1, "active": 4, "high": 12 },
+    "ass_shadow_px": { "type": "integer_range", "low": 0, "active": 2, "high": 8 },
+    "ass_alignment": { "type": "integer_range", "low": 1, "active": 2, "high": 9 },
+    "ass_centiseconds_per_second": { "type": "integer_range", "low": 100, "active": 100, "high": 100 },
+    "seconds_per_hour": { "type": "integer_range", "low": 3600, "active": 3600, "high": 3600 },
+    "seconds_per_minute": { "type": "integer_range", "low": 60, "active": 60, "high": 60 },
+    "storyboard_card_width_px": { "type": "integer_range", "low": 180, "active": 270, "high": 540 },
+    "storyboard_card_height_px": { "type": "integer_range", "low": 320, "active": 480, "high": 960 },
+    "storyboard_bar_max_px": { "type": "integer_range", "low": 80, "active": 200, "high": 400 },
+    "json_indent_spaces": { "type": "integer_range", "low": 0, "active": 2, "high": 8 }
   }
 }
