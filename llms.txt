@@ -1,0 +1,54 @@
+# unit-scale-shorts-maker
+
+> Procedural 9:16 vertical unit-comparison Shorts renderer with animated counters, bouncing silhouettes, and copyright-free synth audio.
+
+## Summary
+
+- Repository: `Amarel-Taylor-Scott/unit-scale-shorts-maker` (version `0.1.0`)
+- Dependencies: Runtime dependencies: Pillow>=10.0.
+- Licence: MIT License (`LICENSE`)
+
+## Install and Test
+
+```bash
+git clone https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker.git
+cd unit-scale-shorts-maker
+pip install -e .
+PYTHONPATH=src:. python3 -m pytest -q
+```
+
+## CLI Entrypoints
+
+- `unit-scale-shorts-maker` -> `unit_scale_shorts_maker.cli:main` (or `PYTHONPATH=src python3 -m unit_scale_shorts_maker.cli --help`)
+
+## Key Files
+
+- [README.md](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/README.md): Project overview, usage examples, and architecture
+- [SKILL.md](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/SKILL.md): Agent skill instructions and guardrails
+- [ATTRIBUTION_AND_PRIOR_ART.md](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Clean-room originality and prior-art credits
+- [pyproject.toml](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/pyproject.toml): Package metadata, dependencies, and entrypoints
+- [LICENSE](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/LICENSE): MIT License text
+
+## Module Map
+
+- [src/unit_scale_shorts_maker/__init__.py](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/src/unit_scale_shorts_maker/__init__.py): Procedural 9:16 unit-comparison vertical video renderer, ASS karaoke exporter, and SVG storyboard previewer.
+- [src/unit_scale_shorts_maker/cli.py](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/src/unit_scale_shorts_maker/cli.py): CLI entrypoint for procedural 9:16 vertical unit-comparison Shorts, ASS karaoke, and HTML/SVG storyboards.
+- [src/unit_scale_shorts_maker/renderer.py](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/src/unit_scale_shorts_maker/renderer.py): Grid-governed procedural 9:16 animated comparison Short generator with original synth audio.
+- [src/unit_scale_shorts_maker/storyboard.py](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/src/unit_scale_shorts_maker/storyboard.py): Standalone ASS karaoke subtitle cue exporter and browser HTML/SVG storyboard preview builder.
+
+## Configuration Grids and Data
+
+- [src/unit_scale_shorts_maker/data/shorts_grid.json](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/src/unit_scale_shorts_maker/data/shorts_grid.json): Declarative settings grid / schema
+
+## Tests
+
+- [tests/test_shorts_maker.py](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/tests/test_shorts_maker.py): Python module test_shorts_maker.py.
+
+## Machine Graph Index
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/graph/items.jsonl): Structured repository index (9 items, one JSON object per line)
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/graph/connections.jsonl): Typed belongs_to and related_to graph edges
+
+## Licence
+
+MIT License. See [LICENSE](https://github.com/Amarel-Taylor-Scott/unit-scale-shorts-maker/blob/main/LICENSE).
